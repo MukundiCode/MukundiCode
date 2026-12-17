@@ -1,51 +1,23 @@
-# Hi!, I'm Mukundi 👋
+# Hi, I’m Mukundi 👋
 
-I'm a software engineer who is mainly focused on backend software development. I love creating scalable and reliable solutions for complex problems. 
+I’m a software engineer based in Cape Town. I mostly build backend services with Java, Groovy, Spring Boot and PostgreSQL. I like working on the parts you only notice when they stop working: background jobs, integrations, and how a system recovers when something fails halfway through.
 
-## 🛠️ Skills and Tools
+Lately I’ve been learning Go and digging deeper into distributed systems and payments.
 
-- Languages: Java, C++, Kotlin, Python, TypeScript, JavaScript
-- Frameworks: Spring Boot, Django, React, Angular
-- Databases: MySQL, MongoDB, PostgreSQL
-- Tools: Git, Docker, Kubernetes, AWS, Firebase
+## Pear Review
 
-## 🚀 Projects
+When a coding agent gives me a 2,000-line diff, I still want to read the code. I just don’t want to jump between six files to figure out what changed.
 
-Here are some of the projects I have worked on or contributed to:
+I built [Pear Review](https://github.com/MukundiCode/pear-review) for the Pi coding agent. It groups changes by what they do, so I can read the implementation and its tests together even when they’re in different files. I can open the actual diff, ask about a line without changing the code, and leave myself a note for later.
 
-- [DevPortfolio.me](https://mydevportfolio.click): Devportfolio is a platform where developers can create their online portfolio, like an online CV. 
-- [Christ Embassy Partnership portal](https://github.com/MukundiCode/cezimrechurch.git): A Spring Boot and React application for my local church that allows the church admin to manage, track, and keep account of church givings and partnerships.
-- [You and Your Baby](https://github.com/MukundiCode/ECD-App): An android application built in Kotlin that assists parents in ensuring maximum developmental progress of their child within the first two years of life
-- [End to End encrypted chat app](https://github.com/MukundiCode/NIS-ChatApp-PGP.git): An end to end encrypted terminal chat application built in Java , that implements the signal protocol used by WhatsApp and Signal.
-- [Water Simulator](https://github.com/MukundiCode/WaterSimulator.git): A water simulator implemented in Java. Input an image file representing a terrain, click on the GUI to add "packets" of water, and press start to see how the water would flow on the terrain.
+[Watch the 81-second demo](https://github.com/MukundiCode/pear-review#demo-121)
 
-## 📫 How to reach me
+## Other things I’ve built
 
-You can find me on:
+- [Church Partnership Portal](https://github.com/MukundiCode/cezimrechurch) · A Spring Boot and React app that helps my local church track giving and partnerships.
+- [DevPortfolio](https://github.com/MukundiCode/portfolio-builder) · A portfolio builder for developers to showcase their work and experience, built with Spring Boot and React.
+- [Water Simulator](https://github.com/MukundiCode/WaterSimulator) · A Java experiment: load a terrain image, drop some water on it, and watch where it flows.
 
-- [LinkedIn](https://www.linkedin.com/in/tinashe-mukundi-chitamba-1843391a7/)
-- [Email](mailto:tinashechitamba@outlook.com)
+## Say hi
 
-## 🌱 What I'm learning
-
-I'm currently learning more about:
-
-- Golang
-- Going deeper on distributed systems
-- Reading Fundamentals of Software Architecture
-
-
-<!--
-**MukundiCode/MukundiCode** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/tinashe-mukundi-chitamba-1843391a7/) · [Email](mailto:tinashechitamba@outlook.com)
